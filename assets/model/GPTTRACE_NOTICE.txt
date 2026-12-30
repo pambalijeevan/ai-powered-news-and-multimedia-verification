@@ -1,0 +1,9 @@
+GPTTrace image detector: Community Forensics ViT-S fine-tune v1 (INT8 ONNX)
+Creator: nakas / GPTTrace
+https://huggingface.co/nakas/gpttrace-cf-vit-ft-v1
+Revision: 207a51024ecfba7c6c1e5839cb3fdf80dc4b8ac1
+SHA-256: 9eeafb1e166965d02071f276effe2e054162908e9ff2896fd557a6768ca5e452
+Weights: CC BY-SA 4.0, unmodified copy; https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://github.com/andrewnakas/gpttrace
+Base: Community Forensics ViT-S, Park & Owens CVPR 2025.
+Weights retain their original license and are not relicensed.

@@ -1,0 +1,44 @@
+{
+  "architectures": [
+    "vit_small_patch16_384"
+  ],
+  "base_model": "OwensLab/commfor-model-384",
+  "base_revision": "6076002bf0d9dd37537f965ee2f06f826c333b61",
+  "calibration": {
+    "intercept": -0.7403357915937764,
+    "method": "bias",
+    "slope": 1.0
+  },
+  "candidate_id": "commfor_384",
+  "color_mode": "RGB",
+  "competition_status": "eligible",
+  "crop": "center",
+  "id2label": {
+    "0": "real",
+    "1": "ai_generated"
+  },
+  "image_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "image_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "input_size": 384,
+  "label2id": {
+    "ai_generated": 1,
+    "real": 0
+  },
+  "license": "MIT",
+  "onnx_sha256": "d75791ba2fa59146025d342cfaafa9ddeab24af117642a94f752ee4c1619375d",
+  "output": "single_raw_logit",
+  "raw_logit_boundary": 1.359375,
+  "rescale_factor": 0.00392156862745098,
+  "resize_short_edge": 440,
+  "target_probability_threshold": 0.65,
+  "training_checkpoint_sha256": "e3259da45b0791ef9f43aa07ceff95ccd590c14c98cb3bcdc573bad23f06de1b",
+  "validation_valid": false
+}

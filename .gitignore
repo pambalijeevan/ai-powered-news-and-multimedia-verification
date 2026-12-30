@@ -1,0 +1,13 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+tests/assets/
+tests/artifacts/
+.env
+.env.*
+public/
+
+node_modules

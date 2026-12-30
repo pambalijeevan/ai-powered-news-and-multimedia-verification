@@ -1,0 +1,13 @@
+{
+  "candidate_id": "commfor_384",
+  "final": {
+    "intercept": -0.7403357915937764,
+    "method": "bias",
+    "raw_boundary": 1.359375,
+    "slope": 1.0,
+    "target_threshold": 0.65
+  },
+  "protocol": "aiblink-frozen-final-calibrator/0.1.0",
+  "selection_role": "calibration",
+  "test_role_opened": false
+}

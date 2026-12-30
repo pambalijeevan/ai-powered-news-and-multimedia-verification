@@ -1,0 +1,8 @@
+Community Forensics Frontier detector (August 2026)
+Thermostatic/community-forensics-frontier-detector-2026-08
+https://huggingface.co/Thermostatic/community-forensics-frontier-detector-2026-08
+MIT license, unmodified model.
+Revision 16db135220b318d811b207db576d90368980b595
+SHA-256 d75791ba2fa59146025d342cfaafa9ddeab24af117642a94f752ee4c1619375d
+Based on OwensLab Community Forensics ViT-S MIT, Park & Owens CVPR 2025.
+Author's calibration slope 1, intercept -0.7403357915937764, evaluation threshold .65. Model is a screening signal, not proof.

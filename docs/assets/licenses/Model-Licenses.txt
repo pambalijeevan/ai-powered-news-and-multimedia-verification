@@ -1,0 +1,21 @@
+Pretrained weights distributed unchanged from the original model authors.
+No benchmark media or training data is distributed with this site.
+
+Community Forensics Frontier detector (Thermostatic), MIT.
+Source / license declaration:
+https://huggingface.co/Thermostatic/community-forensics-frontier-detector-2026-08
+Immutable revision: 16db135220b318d811b207db576d90368980b595
+Model SHA-256: d75791ba2fa59146025d342cfaafa9ddeab24af117642a94f752ee4c1619375d
+Base: OwensLab Community Forensics (Park and Owens), MIT.
+https://huggingface.co/OwensLab/commfor-model-384
+https://github.com/JeongsooP/Community-Forensics
+
+GPTTrace CF ViT-S (nakas / GPTTrace), Creative Commons Attribution-ShareAlike 4.0.
+Source and original license declaration:
+https://huggingface.co/nakas/gpttrace-cf-vit-ft-v1
+Immutable revision: 207a51024ecfba7c6c1e5839cb3fdf80dc4b8ac1
+Model SHA-256: 9eeafb1e166965d02071f276effe2e054162908e9ff2896fd557a6768ca5e452
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Original model files unchanged; this license governs the GPTTrace weights.
+The project's source code is a separate work and does not relicense these weights.
