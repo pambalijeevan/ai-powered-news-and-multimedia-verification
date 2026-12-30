@@ -15,3 +15,6 @@ On a limited, separate holdout of 40 images, the selected image model achieved 8
 
 ## Third-party licensing
 The unchanged bundled model weights retain their upstream licenses, respectively MIT and CC BY-SA 4.0. ONNX Runtime and React are MIT-licensed. Attribution, model revisions, checksums, and license texts/links are in `assets/licenses/` and `assets/model/*NOTICE.txt`. No blanket license is asserted over all components.
+
+### Human-readable reports
+The Download report button saves a local UTF-8 plain-text (.txt) report. It includes the actual verdict and reason, complementary model signals, selected models, the sampled frame timestamps and per-model scores for video, applicable thresholds, and limitations. No raw JSON or logits are exported by default. The classifier and decision policy remain unchanged. Reports include the selected filename; review before sharing.
